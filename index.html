@@ -11,43 +11,33 @@
 
 <body>
   <nav class="navbar bg-body-tertiary"> <!--Empieza la barra de navegación-->
-    <div class="container-fluid">
-      <a class="navbar-brand">
-        <i class="fa-brands fa-instagram"></i>
+    <div class="container-fluid"> <a class="navbar-brand"> <i class="fa-brands fa-instagram"></i>
         <span>Instagram</span></a>
-      <form class="d-flex" role="search">
-      </form>
-      <div class="d-grid gap-2 d-md-flex justify-content-md-end">
-        <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#exampleModal"
-          data-bs-whatever="@getbootstrap">Create a New Post</button>
-        <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown"
-          data-bs-display="static" aria-expanded="false">
-          <i class="fa-solid fa-gear"></i>
-        </button>
+      <form class="d-flex" role="search"> </form>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-end"> <button type="button" class="btn btn-success"
+          data-bs-toggle="modal" data-bs-target="#exampleModal" data-bs-whatever="@getbootstrap">Create a New
+          Post</button> <button type="button" class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown"
+          data-bs-display="static" aria-expanded="false"> <i class="fa-solid fa-gear"></i> </button>
         <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true"
           style="display: none;">
           <div class="modal-dialog">
             <div class="modal-content">
               <div class="modal-header">
-                <h1 class="modal-title fs-5" id="exampleModalLabel">Create a New Post</h1>
-                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Create a New Post</h1> <button type="button"
+                  class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
               </div>
               <div class="modal-body">
                 <form>
-                  <div class="mb-3">
-                    <label for="message-text" class="col-form-label">Caption:</label>
-                    <textarea class="form-control" id="message-text"
-                      placeholder="Add the Caption of your post here"></textarea>
+                  <div class="mb-3"> <label for="message-text" class="col-form-label">Caption:</label> <textarea
+                      class="form-control" id="message-text" placeholder="Add the Caption of your post here"></textarea>
                   </div>
-                  <div class="mb-3">
-                    <button class="btn btn-light"><i class="fa-solid fa-camera"></i></i></button>
+                  <div class="mb-3"> <button class="btn btn-light"><i class="fa-solid fa-camera"></i></i></button>
                     <button class="btn btn-light"><i class="fa-solid fa-location-dot"></i></button>
                   </div>
                 </form>
               </div>
-              <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-                <button type="button" class="btn btn-success">Publish</button>
+              <div class="modal-footer"> <button type="button" class="btn btn-secondary"
+                  data-bs-dismiss="modal">Close</button> <button type="button" class="btn btn-success">Publish</button>
               </div>
             </div>
           </div>
@@ -66,39 +56,74 @@
   </nav><!--termina barra de navegación-->
   <ul class="nav justify-content-center">
     <ul class="nav nav-tabs" id="myTab" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane" type="button"
-          role="tab" aria-controls="home-tab-pane" aria-selected="true"><i class="fa-solid fa-table-cells"></i></button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane" type="button"
-          role="tab" aria-controls="profile-tab-pane" aria-selected="false"><i
-            class="fa-solid fa-square-full"></i></button>
-      </li>
+      <li class="nav-item" role="presentation"> <button class="nav-link active" id="home-tab" data-bs-toggle="tab"
+          data-bs-target="#home-tab-pane" type="button" role="tab" aria-controls="home-tab-pane" aria-selected="true"><i
+            class="fa-solid fa-table-cells"></i></button> </li>
+      <li class="nav-item" role="presentation"> <button class="nav-link" id="profile-tab" data-bs-toggle="tab"
+          data-bs-target="#profile-tab-pane" type="button" role="tab" aria-controls="profile-tab-pane"
+          aria-selected="false"><i class="fa-solid fa-square-full"></i></button> </li>
     </ul>
   </ul>
   <div class="tab-content" id="myTabContent">
     <div class="tab-pane fade show active" id="home-tab-pane" role="tabpanel" aria-labelledby="home-tab" tabindex="0">
-      <div class="row">
-    <div class="col">
-      1 of 3
-    </div>
-    <div class="col">
-      2 of 3
-    </div>
-    <div class="col">
-      3 of 3
+      <div class="container">
+        <div class="row">
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+          <div class="card p-1 col-lg-4 col-md-4 col-sm-6 p-3"> <img src="https://picsum.photos/400/400"
+              alt="Imagen random"> </div>
+        </div>
+      </div>
     </div>
   </div>
-</div>
+  </div>
+  </div>
+  <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
+    <div class="container mt-4" style="max-width: 500px;">
+      <div class="card"> <!-- Encabezado -->
+        <div class="card-header d-flex justify-content-between align-items-center"> <span><strong>Mi Imagen
+              Random</strong></span> <span>08/25</span> </div> <img src="https://picsum.photos/600/400"
+          class="card-img-top img-fluid" alt="Foto de Spark"> <!-- Pie de foto -->
+        <div class="card-body">
+          <p><strong>204 Likes</strong></p>
+          <p>This is an example of a very good photo that you can post on Instagram</p>
+        </div>
+      </div>
+      <div class="card"> <!-- Encabezado -->
+        <div class="card-header d-flex justify-content-between align-items-center"> <span><strong>Mi Imagen
+              Random</strong></span> <span>08/25</span> </div> <img src="https://picsum.photos/600/400"
+          class="card-img-top img-fluid" alt="Foto de Spark"> <!-- Pie de foto -->
+        <div class="card-body">
+          <p><strong>204 Likes</strong></p>
+          <p>This is an example of a very good photo that you can post on Instagram</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header d-flex justify-content-between align-items-center"> <span><strong>Mi Imagen
+              Random</strong></span> <span>08/25</span> </div> <img src="https://picsum.photos/600/400"
+          class="card-img-top img-fluid" alt="Foto de Spark">
+        <div class="card-body">
+          <p><strong>204 Likes</strong></p>
+          <p>This is an example of a very good photo that you can post on Instagram</p>
+        </div>
+      </div>
     </div>
-    <div class="tab-pane fade" id="profile-tab-pane" role="tabpanel" aria-labelledby="profile-tab" tabindex="0">
-    </div>
   </div>
-  </div>
-
-  </div>
-  <!-- Bootstrap JS -->
+<!-- siempre al final Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
